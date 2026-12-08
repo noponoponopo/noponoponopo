@@ -4,29 +4,7 @@
 </a>
 </div>
 
-## 01 / Overview
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=noponoponopo&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=noponoponopo&theme=github_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=noponoponopo&theme=github_dark&utcOffset=9"/>
-
-</div>
-
-<br>
-
-## 02 / Languages
-
-<div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=noponoponopo&theme=github_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=noponoponopo&theme=github_dark"/>
-
-</div>
-
-<br>
+<img width="100%" src="https://git-stats.nopo.dev/overview.svg">
 
 <div align="center">
 
